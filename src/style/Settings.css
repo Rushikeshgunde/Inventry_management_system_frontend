@@ -1,0 +1,63 @@
+/* Main container */
+.settings {
+  padding: 18px;
+  background: #f9fafb;
+}
+
+/* Page title */
+.settings-title {
+  margin-bottom: 15px;
+  color: #1f2937;
+  font-size: 20px;
+}
+
+/* Tabs container */
+.settings-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* Tab button */
+.settings-tab {
+  background: #e5e7eb;
+  color: #374151;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.settings-tab:hover {
+  background: #d1d5db;
+}
+
+/* Active tab */
+.settings-tab.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* Content area */
+.settings-content {
+  background: transparent;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .settings-tabs {
+    flex-wrap: wrap;
+  }
+
+  .settings-tab {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+
+  .settings-title {
+    font-size: 18px;
+  }
+}

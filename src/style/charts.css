@@ -1,0 +1,212 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* ✅ CHANGE: proper equal columns */
+  gap: 20px;  /* ✅ CHANGE: tighter gap */
+  padding: 12px 34px 10px 34px;
+  overflow-y: auto;  /* ✅ CHANGE: enable vertical scrolling */
+}
+
+/* ================= CARD ================= */
+.card {
+  width: 98%;
+  height: 100%;  /* ✅ CHANGE: IMPORTANT — auto height, no fixed height */
+  background: #f2efef;
+  padding: 10px;   /* ✅ CHANGE: very compact padding */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.532);  /* ✅ CHANGE: smaller shadow */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;   /* ✅ CHANGE: prevent card content overflow */
+}
+
+/* ================= TITLE ================= */
+.card h3 {
+  font-size: 16px;   /* ✅ CHANGE */
+  font-weight: 600;
+  margin-bottom: 6px; /* ✅ CHANGE */
+  color: #1f2937;
+}
+
+/* ================= CHART SIZE FIX ================= */
+/* 👇 add this class to ResponsiveContainer parent if needed */
+.chart-card canvas,
+.chart-card svg {
+  max-height: 180px; /* ✅ CHANGE: chart shrink */
+}
+
+/* ================= TABLE ================= */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  table-layout: fixed; /* ✅ IMPORTANT: column alignment fix */
+}
+
+.table th,
+.table td {
+  padding: 8px 10px;           /* ✅ SAME padding */
+  text-align: left;            /* ✅ Align text */
+  vertical-align: middle;      /* ✅ Center vertically */
+}
+
+.table th {
+  background: #f3f4f6;
+  font-weight: 600;
+  color: #111827;
+  border-bottom: 1px solid #2021213b;
+}
+
+.table td {
+   border-bottom: 1px solid #2021213b;
+}
+
+/* ✅ Fix column widths */
+.table th:nth-child(1),
+.table td:nth-child(1) {
+  width: 40%;
+}
+
+.table th:nth-child(2),
+.table td:nth-child(2) {
+  width: 30%;
+  text-align: center;
+}
+
+.table th:nth-child(3),
+.table td:nth-child(3) {
+  width: 30%;
+  text-align: center;
+}
+
+/* ================= ALERT ================= */
+.alert-text {
+  /* width: 100%; */
+  margin-top: 6px;
+  font-size: 16px;
+  color: #dc2626;
+  font-weight: 600;
+  /* justify-content: center; */
+  text-align: center;
+}
+
+
+/* ================= STATUS COLORS ================= */
+.in {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.out {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+
+    /* ✅ CHANGE: allow scroll only on small screens */
+    height: auto;
+  }
+}
+
+
+/* --------------------------------------------------------------------------------------- */
+/* ===== Card ===== */
+.sd-card {
+  height: 100%;
+  width: 98%;
+  background: #f2efef;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.532);
+}
+
+/* ===== Title ===== */
+.sd-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+/* ===== Content Layout ===== */
+.sd-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ===== Legend ===== */
+.sd-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.legend-text {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .sd-content {
+    flex-direction: column;
+  }
+}
+
+/* ----------------------------------------------------------------------------------------------------- */
+/* ===== Recent Stock Activity Table ===== */
+.card-4 {
+  width: 98%;
+  height: 100%;
+  background: #f2efef;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.532);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+} 
+
+.card-4 h3{
+  font-size: 16px;
+}
+
+.table-4 {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #f2efef;
+  table-layout: fixed; /* ✅ IMPORTANT: column alignment fix */
+}
+.table-4 th,
+.table-4 td {
+  padding: 8px 10px;           /* ✅ SAME padding */
+  text-align: left;            /* ✅ Align text */
+  vertical-align: middle;      /* ✅ Center vertically */
+}
+.table-4 th {
+  background: #f3f4f6;
+  font-weight: 600;
+  color: #111827;
+  border-bottom: 1px solid #2021213b;
+}
+.table-4 td {
+  border-bottom: 1px solid #2021213b;
+}
+/* ✅ Fix column widths */

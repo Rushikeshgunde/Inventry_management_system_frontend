@@ -1,0 +1,155 @@
+/* Main container */
+.stockhistory {
+  padding: 18px;
+  background: #f9fafb;
+}
+
+/* Page title */
+.stockhistory-title {
+  margin-bottom: 15px;
+  color: #1f2937;
+  font-size: 20px;
+}
+/* ================================================================================== */
+/* Search box */
+.stockhistory-search {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.stockhistory-search input {
+  width: 260px;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.stockhistory-search input:focus {
+  border-color: #2563eb;
+}
+
+.stockhistory-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.stockhistory-actions input {
+  width: 260px;
+  padding: 6px;
+}
+
+.stockhistory-actions button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+@media print {
+  .stockhistory-actions,
+  .pagination {
+    display: none;
+  }
+}
+
+
+/* ================================================================================== */
+
+/* Content box */
+.stockhistory-content {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.578);
+  overflow: hidden;
+}
+
+/* Table */
+.stockhistory-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+/* Header */
+.stockhistory-table th {
+  background: #f3f4f6;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Sticky header */
+.stockhistory-table thead {
+  position: sticky;
+  top: 0;
+  background: #f3f4f6;
+  z-index: 2;
+}
+
+/* Scrollable body */
+.stockhistory-table tbody {
+  display: block;
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+/* Hide scrollbar – Chrome, Edge, Safari */
+.stockhistory-table tbody::-webkit-scrollbar {
+  display: none;
+}
+
+/* Keep columns aligned */
+.stockhistory-table thead tr,
+.stockhistory-table tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+/* Body cells */
+.stockhistory-table td {
+  padding: 10px;
+  font-size: 14px;
+  color: #111827;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Stock type badge */
+.stockhistory-type {
+  font-weight: 600;
+}
+
+/* IN type */
+.stockhistory-in {
+  color: #10b981;
+}
+
+/* OUT type */
+.stockhistory-out {
+  color: #ef4444;
+}
+
+/* Remove last row border */
+.stockhistory-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stockhistory-table th,
+  .stockhistory-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

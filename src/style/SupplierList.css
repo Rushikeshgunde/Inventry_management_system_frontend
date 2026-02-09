@@ -1,0 +1,188 @@
+/* Main container */
+.supplierlist {
+  padding: 18px;
+  background: #f9fafb;
+}
+
+/* Page title */
+.supplierlist h2,
+.supplierlist-title {
+  margin-bottom: 15px;
+  color: #1f2937;
+  font-size: 20px;
+}
+
+/* Content box */
+.supplierlist-content {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.578);
+  overflow: hidden;
+}
+
+/* Header (button right side) */
+/* .supplierlist-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+} */
+/* ======================================================================================== */
+/* Header layout */
+.supplierlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Search box */
+.supplierlist-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #4e4f51b2;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fff;
+  width: 260px;
+}
+
+.supplierlist-search input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* Empty state */
+.supplierlist-empty {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+/* ======================================================================================== */
+/* Add supplier button */
+.supplierlist-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.supplierlist-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Table */
+.supplierlist-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  overflow: hidden;
+}
+
+/* Header */
+.supplierlist-table th {
+  background: #f3f4f6;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Sticky header */
+.supplierlist-table thead {
+  position: sticky;
+  top: 0;
+  background: #f3f4f6;
+  z-index: 2;
+}
+
+/* Scrollable body */
+.supplierlist-table tbody {
+  display: block;
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+/* Hide scrollbar – Chrome, Edge, Safari */
+.supplierlist-table tbody::-webkit-scrollbar {
+  display: none;
+}
+
+/* Keep columns aligned */
+.supplierlist-table thead tr,
+.supplierlist-table tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+/* Body cells */
+.supplierlist-table td {
+  padding: 10px;
+  font-size: 14px;
+  color: #111827;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Actions column */
+.supplierlist-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* Edit button */
+.supplierlist-edit {
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.supplierlist-edit:hover {
+  background: #059669;
+}
+
+/* Delete button */
+.supplierlist-delete {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.supplierlist-delete:hover {
+  background: #dc2626;
+}
+
+/* Remove last row border */
+.supplierlist-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .supplierlist-table th,
+  .supplierlist-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .supplierlist-btn {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+}

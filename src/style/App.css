@@ -1,0 +1,306 @@
+/* ===== Base Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===================== Sidebar Container ================================================================= */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background-color:rgb(26, 149, 211); /* dark slate */
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+.sidebar .logo {
+  font-size: 22px;
+  gap: 10px;
+}
+/* =========================================================================== */
+/* Normal link */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: #d1d5db;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s, color 0.2s;
+}
+
+
+/* ================================================================================= */
+
+/* Normal link */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: #d1d5db;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Hover ONLY for inactive tabs */
+.sidebar-link:not(.active):hover {
+   background: #bec6d6;
+  color: #ffffff;
+}
+
+/* Active tab */
+.sidebar-link.active {
+  background: #455366;
+  color: #ffffff;
+  cursor: default;
+}
+
+/* Prevent hover override on active */
+.sidebar-link.active:hover {
+  background: #455366;
+  color: #ffffff;
+}
+
+
+
+
+
+/* ================================================================================= */
+
+/* ===== Logo ===== */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  /* border-bottom: 1px solid #374151; */
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* ===== Navigation ===== */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sidebar Buttons */
+.sidebar nav button {
+  background: transparent;
+  border: none;
+  color: #d1d5db;
+  font-size: 16px;
+  padding: 12px 14px;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.sidebar nav button:hover {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+/* ===== Logout Button ===== */
+
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-top: auto;
+  background-color: #ef4444;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout:hover {
+  background-color: #dc2626;
+}
+
+/* ===== Main Content Adjustment ===== */
+/* Apply this class to your main content container */
+.main-content {
+  margin-left: 220px;
+  /* padding: 20px; */
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 220px;
+  }
+
+  .main-content {
+    margin-left: 220px;
+  }
+
+  .sidebar nav button {
+    font-size: 15px;
+    padding: 10px 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+  }
+
+  .logo {
+    margin-bottom: 0;
+    margin-right: 16px;
+    font-size: 18px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .sidebar nav button {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .logout {
+    margin-top: 0;
+    margin-left: auto;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .sidebar nav {
+    display: none; /* hide menu for very small screens */
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+}
+
+/* ===================== End of Sidebar Container ========================================================== */
+
+/* ===== Navbar Container ===== */
+.navbar {
+  height: 64px;
+  width: 100%;
+  background-color:rgb(26, 149, 211);
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ===== Search Input ===== */
+.search {
+  width: 320px;
+  max-width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search::placeholder {
+  color: #9ca3af;
+}
+
+.search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ===== Right Section ===== */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .search {
+    width: 240px;
+  }
+
+  .navbar {
+    padding: 0 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .search {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .nav-right {
+    gap: 12px;
+  }
+}
+/* ===================== End of Navbar Container ============================================================ */

@@ -1,0 +1,75 @@
+/* Main container */
+.systemsettings {
+  padding: 18px;
+  background: #f9fafb;
+}
+
+/* Title */
+.systemsettings-title {
+  margin-bottom: 15px;
+  color: #1f2937;
+  font-size: 20px;
+}
+
+/* Form card */
+.systemsettings-form {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.578);
+  max-width: 460px;
+}
+
+/* Inputs */
+.systemsettings-input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.systemsettings-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Button */
+.systemsettings-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.systemsettings-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .systemsettings-form {
+    padding: 14px;
+  }
+
+  .systemsettings-title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 480px) {
+  .systemsettings {
+    padding: 12px;
+  }
+
+  .systemsettings-form {
+    width: 100%;
+    padding: 12px;
+  }
+}

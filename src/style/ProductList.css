@@ -1,0 +1,177 @@
+/* Main container */
+.productlist {
+  padding: 18px;
+  background: #f9fafb;
+  /* min-height: 70vh; */
+}
+
+/* Page title */
+.productlist h2 {
+  margin-bottom: 15px; 
+  color: #1f2937;
+  font-size: 20px;
+}
+
+/* Content box */
+.productlist-content {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(23, 23, 23, 0.578);
+  /* height: 79vh; */
+  overflow: hidden;
+}
+
+/* ✅ button moves right */
+
+/* .productlist-header {
+  display: flex;
+  justify-content: flex-end; 
+  margin-bottom: 12px;
+} */
+
+/* Add product button */
+.productlist-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.productlist-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Table */
+.productlist-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  overflow: hidden;
+}
+
+/* Header */
+.productlist-table th {
+  background: #f3f4f6;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+  color: #374151;
+}
+/* ================================================================================== */
+/* Header */
+.productlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Search */
+.productlist-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fff;
+  width: 260px;
+}
+
+.productlist-search input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* Empty */
+.productlist-empty {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+/* ================================================================================== */
+/* Make tbody scrollable */
+.productlist-table thead {
+  position: sticky;
+  top: 0;
+  background: #f3f4f6;
+  z-index: 2;
+}
+.productlist-table tbody {
+  display: block;
+  max-height: 65vh;
+  overflow-y: auto;
+}
+/* Hide scrollbar – Chrome, Edge, Safari */
+.productlist-table tbody::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* Keep columns aligned */
+.productlist-table thead tr,
+.productlist-table tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+/* Body cells */
+.productlist-table td {
+  padding: 10px;
+  font-size: 14px;
+  color: #111827;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Action buttons spacing */
+.productlist-table td .productlist-btn {
+  margin-right: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* Edit button */
+.productlist-table td .productlist-btn:first-child {
+  background: #10b981;
+}
+
+.productlist-table td .productlist-btn:first-child:hover {
+  background: #059669;
+}
+
+/* Delete button */
+.productlist-table td .productlist-btn:last-child {
+  background: #ef4444;
+}
+
+.productlist-table td .productlist-btn:last-child:hover {
+  background: #dc2626;
+}
+
+/* Remove last row border */
+.productlist-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .productlist-table th,
+  .productlist-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .productlist-btn {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+}
